@@ -1,0 +1,6 @@
+- Demo Link: https://musicengine.top
+- Demo User Email: demo@musicengine.top
+- Demo User Password: demo123
+- Admin Link: https://musicengine.top/admin/
+- Admin Email: admin@musicengine.top
+- Admin Password: admin123
