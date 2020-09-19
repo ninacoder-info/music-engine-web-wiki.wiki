@@ -1,0 +1,11 @@
+- PHP 7.4+
+- MySQL 5.7+ or MariaDB versions 10.2+
+- Intl PHP Extension
+- OpenSSL PHP Extension
+- PDO PHP Extension
+- Mbstring PHP Extension
+- Tokenizer PHP Extension
+- XML PHP Extension
+- Ctype PHP Extension
+- JSON PHP Extension
+- FFMPEG (option)
