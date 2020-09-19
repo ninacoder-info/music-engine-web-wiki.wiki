@@ -1,0 +1,1 @@
+How to edit logo and music item default artwork
