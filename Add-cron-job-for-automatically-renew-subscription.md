@@ -1,6 +1,6 @@
 Music Engine is required a cron job to run in for for automatically renew subscription. Just add this line below into your cron system.
 
-* * * * * php /path-to-music-engine/artisan schedule:run >> /dev/null 2>&1
+`* * * * * php /path-to-music-engine/artisan schedule:run >> /dev/null 2>&1`
 
 Example for cPanel hosting:
 
