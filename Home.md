@@ -3,7 +3,7 @@ If you just switch to php 7.4 using cPanel  MultiPHP Manager, please wait few ho
 
 ## Drop me an email ninacoder2510@gmail.com if you having trouble with installing script.
 
-# Hot fixes for installing script automatically (500 error).
+# Hot fixes for installing script automatically (500 error) for version 1.0.7
 
 Please download this file, [AdsServiceProvider.php.zip](https://github.com/ninacoder-info/music-engine-web-wiki/files/5309428/AdsServiceProvider.php.zip)
 
