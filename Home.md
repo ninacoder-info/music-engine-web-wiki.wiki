@@ -7,6 +7,6 @@ If you just switch to php 7.4 using cPanel  MultiPHP Manager, please wait few ho
 
 Please download this file, [AdsServiceProvider.php.zip](https://github.com/ninacoder-info/music-engine-web-wiki/files/5309428/AdsServiceProvider.php.zip)
 
-Extract then upload the folder app\Providers\ overwrite the current one.
+Extract then upload on to the folder app\Providers\ overwrite the current one.
 
 Really sorry for trouble, I will migrate this in the next update.
