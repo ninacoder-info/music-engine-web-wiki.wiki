@@ -14,4 +14,4 @@ Really sorry for trouble, I will migrate this in the next update.
 
 # Troubleshooting
 
-proc_open Laravel error – Fix it without compromising server security
+[Can't upload image such as avatar and music ... proc_open Laravel error](https://github.com/ninacoder-info/music-engine-web-wiki/wiki/16.-proc_open-Laravel-error-%E2%80%93-Fix-it-without-compromising-server-security)
