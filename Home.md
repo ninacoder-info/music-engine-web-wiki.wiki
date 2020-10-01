@@ -1,1 +1,12 @@
-Welcome to the music-engine-web-wiki wiki!
+# Important note for customer using cPanel
+If you just switch to php 7.4 using cPanel  MultiPHP Manager, please wait few hours for cPanel apply it completely (some report it take 2 hours) or contact your hosting support to make sure by restarting the server. Other wise script will show 500 error and you can't install.
+
+## Drop me an email ninacoder2510@gmail.com if you having trouble with installing script.
+
+# Hot fixes for installing script automatically (500 error).
+
+Please download this file, [AdsServiceProvider.php.zip](https://github.com/ninacoder-info/music-engine-web-wiki/files/5309428/AdsServiceProvider.php.zip)
+
+Extract then upload the folder app\Providers\ overwrite the current one.
+
+Really sorry for trouble, I will migrate this in the next update.
