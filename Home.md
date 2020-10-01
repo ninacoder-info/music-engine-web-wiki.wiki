@@ -10,3 +10,8 @@ Please download this file, [AdsServiceProvider.php.zip](https://github.com/ninac
 Extract then upload on to the folder `app\Providers\` overwrite the current one.
 
 Really sorry for trouble, I will migrate this in the next update.
+
+
+# Troubleshooting
+
+proc_open Laravel error – Fix it without compromising server security
