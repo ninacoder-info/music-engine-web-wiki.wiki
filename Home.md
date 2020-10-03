@@ -1,3 +1,9 @@
+#Urgent hot fix for 1.0.8 (song page not loading).
+
+[SongController.php.zip](https://github.com/ninacoder-info/music-engine-web-wiki/files/5321129/SongController.php.zip)
+
+Please download this file, extract then upload to `App\Http\Controllers\Frontend\ `Folder, overwrite the current one.
+
 # Important note for customer using cPanel
 If you just switch to php 7.4 using cPanel  MultiPHP Manager, please wait few hours for cPanel apply it completely (some report it take 2 hours) or contact your hosting support to make sure by restarting the server. Other wise script will show 500 error and you can't install.
 
