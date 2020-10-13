@@ -13,3 +13,6 @@ If you just switch to php 7.4 using cPanel  MultiPHP Manager, please wait few ho
 
 - Shared hosting. Can't upload image such as avatar and music ... proc_open Laravel error
 Just open .env file in the root of project. change the PHP_PROC_OPEN=true to PHP_PROC_OPEN=false
+- Can't upload song. Make sure you set the post max size to 128MB
+
+<img width="1016" alt="Screen Shot 2020-10-14 at 01 56 39" src="https://user-images.githubusercontent.com/63708869/95903722-bf578d00-0dc0-11eb-8784-c33a4c4201e9.png">
