@@ -6,6 +6,11 @@ Delete all files from your server, except .env and Storage folder.
 
 Upload all the files which you just downloaded from codecanyon.
 
+Go to storage/framework/cache/data delete all files and folders inside
+Go to storage/framework/sessions delete all files inside
+Go to storage/framework/views delete all files inside
+
+
 Now if you can run a php artisan, you should run this command.
 
 `php artisan migrate`
