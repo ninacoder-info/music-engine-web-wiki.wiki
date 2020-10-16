@@ -1,7 +1,3 @@
-# Urgent hot fix for 1.2.2 (Can't install).
-
-[install.php.zip](https://github.com/ninacoder-info/music-engine-web-wiki/files/5373308/install.php.zip)
-
 Please download this file, extract then upload to root folder of the Project, overwrite the current one.
 
 # Important note for customer using cPanel
