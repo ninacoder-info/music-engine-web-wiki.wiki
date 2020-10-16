@@ -10,6 +10,10 @@ Step 1. Open your .env, add following lines. Remember to edit with wasabi API an
 
 `WASABI_URL=`
 
+Your .env should look like
+
+<img width="685" alt="Screen Shot 2020-10-17 at 06 40 37" src="https://user-images.githubusercontent.com/63708869/96322545-af031480-1043-11eb-85b1-db92ae1ad0be.png">
+
 Open config/filesystem.php, add this.
 
 ` 'wasabi' => [`
