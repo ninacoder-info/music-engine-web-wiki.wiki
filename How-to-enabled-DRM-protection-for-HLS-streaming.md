@@ -25,9 +25,9 @@ Now create enc.keyinfo (in public folder too)
 
 The file content should look like
 
-    `https://yoursite.com/enc.key`
-    `/home/nina/public_html/public/enc.key   <~~~ should be the full part to enc.key file`
-    `ecd0d06eaf884d8226c33928e87efa33`
+    https://yoursite.com/enc.key
+    /home/nina/public_html/public/enc.key   <~~~ should be the full path to enc.key file
+    ecd0d06eaf884d8226c33928e87efa33
 
 
 Save.
