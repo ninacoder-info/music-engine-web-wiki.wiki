@@ -19,4 +19,8 @@ Open .env (the file located in the root of Music Engine Project). Find PAYPAL_AP
     PAYPAL_APP_CLIENT_ID=ATukahwfoawChOh5GaSDnwWXVcfrZ0fIKmHsIJbC2onGh_fmIJIWy01EgrXqcfVSsawf
     PAYPAL_APP_SECRET=INWFNDJF32hbfWupKjCj-oiE4XVkUzKPSgHBNV61yoqMoHzHGrB9YqHM4wq9hbd6ZlLcI_iHWHDG
 
+Don't forget login in to your admin, Settings -> Payments tab, turn off the paypal sandbox.
+
+<img width="960" alt="Screen Shot 2020-10-19 at 17 46 36" src="https://user-images.githubusercontent.com/63708869/96441100-21861700-1233-11eb-826e-98f018901e67.png">
+
 Done
