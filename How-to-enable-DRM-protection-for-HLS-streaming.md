@@ -30,4 +30,8 @@ The file content should look like
     ecd0d06eaf884d8226c33928e87efa33
 
 
+Now, Go to Admin -> Settings -> Music, enabled the DRM option
+
+<img width="885" alt="Screen Shot 2020-10-19 at 17 49 24" src="https://user-images.githubusercontent.com/63708869/96441250-7033b100-1233-11eb-9cd6-f3e70534b8ff.png">
+
 Save.
