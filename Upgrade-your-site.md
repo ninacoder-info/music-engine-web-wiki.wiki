@@ -33,7 +33,7 @@ You don't have to follow this step if you don't want to enable automation featur
 
 Open .env, head to bottom of the file.
 
-Add following line
+Add following lines
 
     SPOTIFY_CLIENT_ID=
     SPOTIFY_CLIENT_SECRET=
