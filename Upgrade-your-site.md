@@ -1,32 +1,41 @@
-How to upgrade from version 1.0.7 to 1.0.8
+How to upgrade from version 1.x.x to 2.0.0
 
-This update is very complex, but good news is you will only need to follow the instruction for this update. All other ongoing update will be done automatically by admin panel.
+## Please backup your site before doing the update, you can backup your website by use Backup feature in admin section.
 
-Delete all files from your server, except .env and Storage folder.
+## Step 1
+Download this file and upload to your config/ folder.
 
-Upload all the files which you just downloaded from codecanyon.
+[self-update.php.zip](https://github.com/ninacoder-info/music-engine-web-wiki/files/5488250/self-update.php.zip)
 
-`Go to storage/framework/cache/data delete all files and folders inside`
+Delete the file located at `storage/app/self-updater-new-version`
+ 
+## Step 2
+Enter your admin http://yoursite.com/admin/upgrade and follow the instruction to update your website to version 2.0.x
 
-`Go to storage/framework/sessions delete all files inside`
+## Step 3
 
-`Go to storage/framework/views delete all files inside`
+After the updater show the message "Update success".
 
+Please download this file.
 
-Now if you can run a php artisan, you should run this command.
+[app.php.zip](https://github.com/ninacoder-info/music-engine-web-wiki/files/5488255/app.php.zip)
 
-`php artisan migrate`
+Now, download this file, upload to config/app.php
 
-If you don't know how, so option 2, login to you admin : yoursite.com/admin
+Download this file and upload to your config/ folder.
 
-After hit enter you will face a 500 error page. Don't worries just page this url to your browser
+[option]
 
-`yoursite.com/settings`
+Open folder boostrap/cache and delete all files in there.
 
-Then locate to Utilities -> Terminal
+## Step 4
+You don't have to follow this step if you don't want to enable automation feature on your site.
 
-In the box type
+Open .env, head to bottom of the file.
 
-`migrate --force`
+Add following line
 
-Ok you are done
+SPOTIFY_CLIENT_ID=
+SPOTIFY_CLIENT_SECRET=
+
+DONE
