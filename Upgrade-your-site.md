@@ -35,7 +35,7 @@ Open .env, head to bottom of the file.
 
 Add following line
 
-SPOTIFY_CLIENT_ID=
-SPOTIFY_CLIENT_SECRET=
+    SPOTIFY_CLIENT_ID=
+    SPOTIFY_CLIENT_SECRET=
 
 DONE
