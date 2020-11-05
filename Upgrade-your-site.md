@@ -40,4 +40,7 @@ Add following lines
     SPOTIFY_CLIENT_ID=
     SPOTIFY_CLIENT_SECRET=
 
+## Step 5 (option)
+If you are going to use landing page, you should download the patch from codecanyon, locate public/skins/default/images and upload all missing images.
+
 DONE
