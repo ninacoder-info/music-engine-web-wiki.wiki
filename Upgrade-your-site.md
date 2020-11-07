@@ -20,7 +20,7 @@ After the updater show the message "Update success".
 
 Please download this file.
 
-[app.php.zip](https://github.com/ninacoder-info/music-engine-web-wiki/files/5488255/app.php.zip)
+[app.php.zip](https://github.com/ninacoder-info/music-engine-web-wiki/files/5504731/app.php.zip)
 
 Now, download this file, upload to config/app.php
 
