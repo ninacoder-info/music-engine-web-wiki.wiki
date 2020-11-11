@@ -1,8 +1,15 @@
-How to upgrade from version 1.x.x to 2.0.0
 
 ## Please backup your site before doing the update, you can backup your website by use Backup feature in admin section.
 
 ## Make sure you has set the php.ini max_execution_time to 300 (minimum)
+
+#How to upgrade from version 2.x.x to 2.x.x
+
+Delete the file located at `storage/app/self-updater-new-version`
+
+Enter your admin http://yoursite.com/admin/upgrade and follow the instruction to update your website to version 2.0.x
+
+#How to upgrade from version 1.x.x to 2.0.0
 
 ## Step 1
 Download this file and upload to your config/ folder.
