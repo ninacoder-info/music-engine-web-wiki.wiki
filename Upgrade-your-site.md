@@ -7,7 +7,9 @@
 
 Delete the file located at `storage/app/self-updater-new-version`
 
-Enter your admin http://yoursite.com/admin/upgrade and follow the instruction to update your website to version 2.0.x
+Enter your admin http://yoursite.com/admin/upgrade and follow the instruction to update your website to version 2.x.x
+
+
 
 # How to upgrade from version 1.x.x to 2.0.0
 
