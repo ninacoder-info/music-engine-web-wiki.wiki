@@ -4,13 +4,13 @@ If you are going to move your site to a new location, for example: change your h
 ### Step 2: open .env (located at the root of the project) then edit your site url to the correct one (with or without https, www or none-www).
 ### Step 3: (option) delete public/storage shortcut symlink, only do this if you are going to change hosting server.
 ### Step 4: (option) redirect 301 from non-https to https by edit public/.htaccess remove the letter # from line 13 and 14.
-Before
+**Before**
 
     # Redirect from non https to https
     #RewriteCond %{HTTPS} off
     #RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
-After
+**After**
 
     # Redirect from non https to https
     RewriteCond %{HTTPS} off
