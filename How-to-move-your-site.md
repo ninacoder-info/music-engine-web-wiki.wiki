@@ -10,7 +10,8 @@ Before
     #RewriteCond %{HTTPS} off
     #RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
-After 
+After
+
     # Redirect from non https to https
     RewriteCond %{HTTPS} off
     RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
