@@ -20,4 +20,6 @@ If you are going to move your site to a new location, for example: change your h
 
 Click to Utilities (left sidebar) -> Terminal -> Other (button) -> select laroute:generate -> run
 
+Click to Utilities (left sidebar) -> Terminal -> Other (button) -> select storage:link -> run
+
 ### DONE
