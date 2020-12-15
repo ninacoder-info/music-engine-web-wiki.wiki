@@ -53,3 +53,7 @@ Add following lines
 If you are going to use landing page, you should download the patch from codecanyon, locate public/skins/default/images and upload all missing images.
 
 DONE
+
+
+
+To prevent update from overwrite your project file, edit config/self-update.php, in there in you special file or folder you dont want to be overwritten.
