@@ -37,18 +37,18 @@ Now, Go to Admin -> Settings -> Music, enabled the DRM option
 
 NOTE: if you are using s3 to store your HLS conversion, you have to config 
 
-`[`
-    `{`
-        `"AllowedHeaders": [],`
-        `"AllowedMethods": [`
-            `"GET"`
-        `],`
-        `"AllowedOrigins": [`
-            `"*"`
-        `],`
-        `"ExposeHeaders": []`
-    `}`
-`]`
+    [
+        {
+            "AllowedHeaders": [],
+            "AllowedMethods": [
+                "GET"
+            ],
+            "AllowedOrigins": [
+                "*"
+            ],
+            "ExposeHeaders": []
+        }
+    ]
 
 <img width="914" alt="Screen Shot 2021-01-05 at 00 46 49" src="https://user-images.githubusercontent.com/63708869/103563541-862a4700-4eef-11eb-83d1-0b1c74c2b02c.png">
 
