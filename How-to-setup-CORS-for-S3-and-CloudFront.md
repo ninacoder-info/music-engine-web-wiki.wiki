@@ -2,14 +2,14 @@ HLS streaming on S3 require CORS has to be enabled.
 
 The steps detailed there are as follows:
 
-## 1 In your S3 bucket go to Permissions -> CORS configuration
-## 2 Add rules for CORS in the editor, the <AllowedOrigin> rule is the important one. Save the configuration. 
+## 1, In your S3 bucket go to Permissions -> CORS configuration
+## 2, Add rules for CORS in the editor, the <AllowedOrigin> rule is the important one. Save the configuration. 
 
 ![](https://i.stack.imgur.com/P1oLj.png)
 
-## 3 If you are using CloudFront, In your CloudFront distribution go to Behavior -> choose a behavior -> Edit
+## 3, If you are using CloudFront, In your CloudFront distribution go to Behavior -> choose a behavior -> Edit
 
-## 4 Depending on whether you want OPTIONS responses cached or not, there are two ways according to AWS:
+## 4, Depending on whether you want OPTIONS responses cached or not, there are two ways according to AWS:
 
 * If you want OPTIONS responses to be cached, do the following:
 * Choose the options for default cache behavior settings that enable caching for OPTIONS responses.
