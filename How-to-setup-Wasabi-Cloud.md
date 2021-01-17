@@ -1,4 +1,4 @@
-# You can't use wasabi trial account with the script. Wasabi do not allow you public and stream the file if you are trial. You have to add your credit card to active your wasabi.
+# NOTE: You can't use wasabi trial account with the script. Wasabi do not allow you public and stream the file if you are trial. You have to add your credit card to active your wasabi.
 
 
 Step 1. Open your .env, add following lines. Remember to edit with wasabi API and secret key
