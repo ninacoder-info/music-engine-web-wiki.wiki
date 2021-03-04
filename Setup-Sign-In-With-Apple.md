@@ -81,7 +81,7 @@
 5. Set the necessary environment variables in your `.env` file:
 
     ```env
-    SIGN_IN_WITH_APPLE_REDIRECT="/apple/login/controller/callback/action"
+    SIGN_IN_WITH_APPLE_REDIRECT="https://yoursite.com/connect/callback/apple"
     SIGN_IN_WITH_APPLE_CLIENT_ID="your app's service id as registered with Apple"
     SIGN_IN_WITH_APPLE_CLIENT_SECRET="your app's client secret as calculated in step 4"
     ```
