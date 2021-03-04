@@ -13,7 +13,7 @@
     - Configure "Sign In With Apple":
         - Primary App Id: (select the primary app id created in step 1)
         - Web Domain: example.com (the domain of your web site)
-        - Return URLs: https://example.com/apple-signin (the route pointing to the callback method in your controller)
+        - Return URLs: https://yoursite.com/connect/callback/apple (the route pointing to the callback method in your controller)
         - Click "Save".
         - Click the "Edit" button to edit the details of the "Sign In With Apple"
             configuration we just created.
