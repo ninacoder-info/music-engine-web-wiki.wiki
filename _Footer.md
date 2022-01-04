@@ -1,1 +1,0 @@
-To install use aaPanel, please setup site like those picture bellow
