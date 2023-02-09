@@ -11,6 +11,7 @@ Locate the project files on your hosting, delete the folders "bootstrap," "app,"
 
 ## Step 4:
 Delete the file "resources/views/frontend/default/index.blade.php" and upload the same file from the zip file you downloaded.
+Delete the folder "resources/views/backend" and upload the same folder from the zip file you downloaded.
 
 ## Step 5:
 Upload "public/js/engine.min.js" to the same location on hosting files.
