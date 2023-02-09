@@ -1,3 +1,5 @@
+We have made simplification changes to the script, which is why the auto-update will not work for versions below 3.0.0.0. If you want to update your site, please follow the guide below step by step.
+
 Step 1: Make sure you are on version 2.2.6.3 or higher. Take a full backup of your site to prevent any trouble.
 
 Step 2: Download the zip file from Codecanyon and unzip it.
