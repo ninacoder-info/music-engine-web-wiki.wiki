@@ -7,7 +7,7 @@ Make sure you are on version 2.1.6.3 or higher. Take a full backup of your site 
 Download the zip file from Codecanyon and unzip it.
 
 ## Step 3:
-Locate the project files on your hosting, delete the folders "bootstrap," "app," "routes," "database," and "vendor," and upload the same folders from the zip file you downloaded.
+Locate the project files on your hosting, delete the folders "bootstrap," "app," "routes," "database," and "vendor," and upload the same folders from the zip file you downloaded. Please do not make mistaken delete anything else.
 
 ## Step 4:
 Delete the file "resources/views/frontend/default/index.blade.php" and upload the same file from the zip file you downloaded.
