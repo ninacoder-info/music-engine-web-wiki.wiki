@@ -19,3 +19,5 @@ Upload "public/js/engine.min.js" to the same location on hosting files.
 https://yoursite.com/admin/helpers/terminal/artisan
 Type in the command box "migrate --force" then hit "Send" the command. For more details please check the picture bellow
 
+<img width="1212" alt="Screenshot 2023-02-09 at 13 24 08" src="https://user-images.githubusercontent.com/63708869/217735284-b9cf8516-61f4-4c50-8d46-30b3172afe9a.png">
+
