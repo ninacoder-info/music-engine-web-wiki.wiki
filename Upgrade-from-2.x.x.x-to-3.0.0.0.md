@@ -1,4 +1,4 @@
-We have made significant changes to the script, which is why the auto-update will not work for versions below 3.0.0.0. If you want to update your site, please follow the guide below step by step.
+We have made significant changes to the script, which is why the auto-update will not work for versions below 3.0.0.0. If you wish to update your site, please follow the guide below step by step.
 
 ## Step 1:
 Make sure you are on version 2.1.6.3 or higher.
